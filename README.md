@@ -4,11 +4,10 @@
  I am iTz_R1g a highschool student interested in cybersecurity and embedded systems !
 
 ## About Me
-i use arch BTW :) 
 
 [+] Founder of [TenebraOS](https://itzr1g.github.io/tenebra.github.io/)
 
-[+] Currently learning:
+[+] Currently learning :
 - Reverse engineering
 - How robots and embedded systems work
 - Practicing eJPTv2 and cisco security+
@@ -17,7 +16,7 @@ i use arch BTW :)
 - Linux
 
 
-[+] Working on:
+[+] Working on :
  - TenebraOS
  - Romer Screen Mirroring App (soon)
  - Torrent client
@@ -42,5 +41,7 @@ i use arch BTW :)
  - I glaze linux
  - I dont have a life
  - Used to be a video editor
+
+HM : i use arch BTW :) 
   
 
