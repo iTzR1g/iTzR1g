@@ -1,16 +1,46 @@
 ## Hi there 👋
 
-<!--
-**iTzR1g/iTzR1g** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+ I am iTz_R1g a highschool student interested in cybersecurity and embedded systems !
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+i use arch BTW :) 
+
+[+] Founder of [TenebraOS](https://itzr1g.github.io/tenebra.github.io/)
+
+[+] Currently learning:
+- Reverse engineering
+- How robots and embedded systems work
+- Practicing eJPTv2 and cisco security+
+- C and C++
+- Python
+- Linux
+
+
+[+] Working on:
+ - TenebraOS
+ - Romer Screen Mirroring App (soon)
+ - Torrent client
+
+[+] Interested in:
+- Homelabing
+- Robotics
+- Cybersecurity
+- Programming
+
+[+] Skills :
+ - Penetration Tester ([THM Profile](https://tryhackme.com/p/R1g))
+ - Code in : C,Cpp,Python,Kotlin,Java,Node.js,Bash
+ - Made several robotics projects
+ - i use arch BTW
+
+[+] Fun facts about me :
+ - I like cats
+ - I love working under pressure
+ - I am a great team leader
+ - I use arch btw
+ - I glaze linux
+ - I dont have a life
+ - Used to be a video editor
+  
+
