@@ -17,9 +17,9 @@
 
 
 [+] Working on :
- - TenebraOS
- - Romer Screen Mirroring App (soon)
- - Torrent client
+ - [TenebraOS](https://itzr1g.github.io/tenebra.github.io/)
+ - [Romer][https://github.com/iTzR1g/Romer] Screen Mirroring app)
+ - Torrent client (soon)
 
 [+] Interested in:
 - Homelabing
