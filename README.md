@@ -18,6 +18,7 @@
 
 [+] Working on :
  - TenebraOS
+ - OllaChain
  - Romer Screen Mirroring app
  - Torrent client (soon)
 
@@ -35,12 +36,12 @@
 
 [+] Fun facts about me :
  - I like cats
- - I love working under pressure
- - I am a great team leader
+ - Obsessed with Tech
  - I use arch btw
- - I glaze linux
- - I dont have a life
+ - Linux user
+ - I like arts
  - Used to be a video editor
+ - ex-graphic designer
 
 HM : i use arch BTW :) 
   
